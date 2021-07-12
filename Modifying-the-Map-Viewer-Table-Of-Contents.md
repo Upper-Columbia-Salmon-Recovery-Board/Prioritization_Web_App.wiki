@@ -27,12 +27,14 @@ Each group layer category is defined as a new DIV as shown below..
       <div class="layer-list-body" data-dojo-attach-point="layerListBody3">
       </div>
     </div>
-</div>```
+</div>
+```
 
-If I wanted to add a new category named _My Projects_, I would do so using a new DIV tag and a layerListTitle layerListBody CSS class:
+If I wanted to add a new category named "My Projects", I would do so using a new DIV tag and a layerListTitle layerListBody CSS class:
 
 
-```<div>
+```
+<div>
   <div class="layers-section" data-dojo-attach-point="layersSection">
     <div class="layer-list-title" data-dojo-attach-point="layerListTitle1">Projects</div>
     <div class="layer-filter-node" data-dojo-attach-point="layerFilterNode"></div>
@@ -53,7 +55,8 @@ If I wanted to add a new category named _My Projects_, I would do so using a new
       <div class="layer-list-body" data-dojo-attach-point="layerListBody4">
       </div>
     </div>
-</div>```
+</div>
+```
 
 # Adding Layers and Binding to a Group Layer Name
 
@@ -75,6 +78,7 @@ You can add a collection of Layer ID names to the LayerListView module object.
           this.layerListView1.foldOrUnfoldAllLayers(false);
           this.layerListView2.foldOrUnfoldAllLayers(false);
         }
-      },```
+      },
+```
 
 The foldOrUnfoldAllLayers property determines whether or not the group layer is expanded or not.
