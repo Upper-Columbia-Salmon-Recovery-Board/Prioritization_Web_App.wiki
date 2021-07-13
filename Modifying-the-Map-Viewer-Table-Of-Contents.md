@@ -4,6 +4,33 @@ Esri ArcGIS Online does not support the concept of a grouped layer as is availab
 
 A limitation of this approach is that each time new layers are added, removed, or rearranged to the Web Map, modifications need to be made to the JavaScript and HTML files which support this functionality.
 
+# Before You Make Changes to the Map Viewer Table of Contents (TOC) You Need to Turn On the Console
+
+* Uncomment line 101 in $APP_HOME\Server\$WEB_APP_BUILDER_APP\Widgets\LayerList\LayerInfo.js.  
+```
+  init: function() {
+      // new section
+      // the order of methods below cannot be changed.
+      this.newSubLayers = this.obtainNewSubLayers();
+      // init _subLayerInfoIndex
+      this._initSubLayerInfoIndex();
+      //this._resetLayerObjectVisiblityBeforeInit();
+      this._initVisible();
+      if (this.originOperLayer.popupInfo) {
+        this.popupVisible = true;
+      }
+      // init _oldIsShowInMap, must after _initVisible()
+      this._oldIsShowInMap = this.isShowInMap();
+      // init _oldFilter
+      this._initOldFilter();
+      // init _serviceDefinitionBuffer
+      this._initServiceDefinitionBuffer();
+
+      this._bindEvent();
+      //Turn on this console log to get values for Layer
+**      console.log(this._layerInfos);**
+    },
+```
 # Adding a new Category the TOC
 
 To add or modify the table of contents values, you will need to open the Widget.html file located in $APP_HOME\Server\$WEB_APP_BUILDER_APP\Widgets\LayerList.
