@@ -28,9 +28,13 @@ A limitation of this approach is that each time new layers are added, removed, o
 
       this._bindEvent();
       //Turn on this console log to get values for Layer
-**      console.log(this._layerInfos);**
+    console.log(this._layerInfos);**
     },
 ```
+
+* Open Your Browser Web Developer Tools To View the Console.
+* Expand the _layerInfos Array Object to capture the layer ID.
+
 # Adding a new Category the TOC
 
 To add or modify the table of contents values, you will need to open the Widget.html file located in $APP_HOME\Server\$WEB_APP_BUILDER_APP\Widgets\LayerList.
